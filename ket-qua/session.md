@@ -1,0 +1,42 @@
+# Session · Day 24 · Dây chuyền cuboid
+
+- Mã nhóm: NhomMoiNgayMotTen
+- Lớp: K5-L2
+- SEED: 24
+- Số thành viên: 4 (TV1, TV2, TV3, TV4), 24 frame, 6 frame mỗi phần việc
+- Danh sách frame: `local/frames.txt` (không commit), theo thứ tự coach giao
+- SHA256 danh sách frame: `4838794de08b5755f717e571455532b648a4f57c214f499f2506be6804b7828e`
+- Lệnh tạo lịch: `python scripts/session.py local/frames.txt TV1 TV2 TV3 TV4 --out ket-qua/schedule.csv`
+
+## Vai phụ trách
+
+| Bí danh | Phần việc tác giả | Vai phụ trách |
+| --- | --- | --- |
+| TV1 | L1 | Guideline, mã lỗi và báo cáo cải thiện |
+| TV2 | L2 | Gom audit, snapshot, repo và labkit |
+| TV3 | L3 | Nghiệm thu QC 5, Gold và slide |
+| TV4 | L4 | Trưởng nhóm · Sprint script và cổng QC |
+
+## Lịch chuyền vòng 1 (`schedule.csv`)
+
+| Phần việc | Frame | T | K1 | K2 |
+| --- | --- | --- | --- | --- |
+| L1 | s04f16 s05f58 s02f33 s02f51 s02f25 s02f39 | TV1 | TV2 | TV3 |
+| L2 | s02f26 s01f46 s02f17 s03f25 s01f06 s04f45 | TV2 | TV3 | TV4 |
+| L3 | s04f59 s01f59 s01f14 s05f24 s05f11 s04f47 | TV3 | TV4 | TV1 |
+| L4 | s03f35 s05f15 s01f43 s03f10 s02f20 s03f47 | TV4 | TV1 | TV2 |
+
+Task CVAT của mỗi phần việc nằm trên máy tác giả. K1 rồi K2 sang máy đó để kiểm và xuất snapshot.
+
+## Task CVAT
+
+| Phần việc | Máy | Task ID | Ghi chú |
+| --- | --- | --- | --- |
+| L1 | TV1 | | |
+| L2 | TV2 | 44 | CVAT 2.81.0 local (cổng 8081); pre-label PointPillars `best_config.json` Day 14: 71 cuboid (Car 56, Cyclist 14, Pedestrian 1); r0 xuất ra `snapshots/r0_L2.csv` |
+| L3 | TV3 | | |
+| L4 | TV4 | | |
+
+## Thay đổi lịch và quy tắc
+
+- Vòng 2: giữ tác giả và frame, đổi chỗ K1/K2 bằng `session.py --round 2` (ghi vào `schedule_r2.csv` lúc 16:25).
