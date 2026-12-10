@@ -1,23 +1,25 @@
 # TEAM · Day 24
 
-- Mã nhóm:
-- Lớp:
+- Mã nhóm: NhomMoiNgayMotTen
+- Lớp: K5-L2
 
 Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác giả, K1 và K2 là hai người kiểm khác nhau.
 
 | Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 |
 | --- | --- | --- | --- | --- | --- |
-| L1 | | | | | |
-| L2 | | | | | |
-| L3 | | | | | |
-| L4 | | | | | |
-| L5 nếu có | | | | | |
+| L1 | TV1 | TV2 | TV3 | TV3 | TV2 |
+| L2 | TV2 | TV3 | TV4 | TV4 | TV3 |
+| L3 | TV3 | TV4 | TV1 | TV1 | TV4 |
+| L4 | TV4 | TV1 | TV2 | TV2 | TV1 |
+| L5 nếu có | - | - | - | - | - |
 
 | Trách nhiệm | Thành viên |
 | --- | --- |
-| Guideline và mã lỗi | |
-| Gom audit và snapshot | |
-| Sprint script | |
-| Nghiệm thu QC 5 | |
+| Guideline và mã lỗi | TV1 |
+| Gom audit và snapshot | TV2 |
+| Sprint script | TV4 |
+| Nghiệm thu QC 5 | TV3 |
 
 Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở vòng 2. Đưa phần tự đánh giá và số liệu vào báo cáo riêng của nhóm.
+
+- **TV1 (Bùi Quốc Bình · 2A202603260):** Đã sửa pre-label `L1` (`r0_L1.csv` 64 hộp → `r1_L1_K2.csv` 51 hộp), soạn `guideline_v0.md`, lập `cr_form.csv` (`DX-01`..`DX-04`) và cập nhật `guideline_v1.md`; vòng 2 siết đáy hộp về `≤ 0,20 m`, đối chiếu camera 7 góc cho hộp gần dải phân cách và bật `occluded=1` (`r2_L1_K2.csv` đạt 0 cờ starter, 0 lỗi nặng).
