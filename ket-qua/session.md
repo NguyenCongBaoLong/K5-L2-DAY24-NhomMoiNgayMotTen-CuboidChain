@@ -34,7 +34,7 @@ Task CVAT của mỗi phần việc nằm trên máy tác giả. K1 rồi K2 san
 | --- | --- | --- | --- |
 | L1 | TV1 | Local | Pre-label PointPillars `best_config.json` Day 14: 64 cuboid (Car 57, Cyclist 6, Pedestrian 1); r0→r1→r2 khóa `r2_L1_K2.csv` (51 cuboid: Car 49, Cyclist 2) |
 | L2 | TV2 | 44 | CVAT 2.81.0 local (cổng 8081); pre-label PointPillars `best_config.json` Day 14: 71 cuboid (Car 56, Cyclist 14, Pedestrian 1); r0 xuất ra `snapshots/r0_L2.csv` |
-| L3 | TV3 | | |
+| L3 | TV3 | 37 | CVAT 2.83.0 local (cổng 8080); pre-label PointPillars `best_config.json` Day 14: 160 cuboid (Car 116, Cyclist 36, Pedestrian 8) → `r1_L3_T.csv` 128 cuboid (Car 97, Cyclist 24, Pedestrian 6, Truck 1) |
 | L4 | TV4 | 68 | CVAT 2.74.1 local (cổng 8080); pre-label PointPillars Day 14: 192 cuboid (`r0_L4.csv`); r0→r1→r2 khóa `r2_L4_K2.csv` (67 cuboid, 0 cờ `checks.py`) |
 
 ## Thay đổi lịch và quy tắc

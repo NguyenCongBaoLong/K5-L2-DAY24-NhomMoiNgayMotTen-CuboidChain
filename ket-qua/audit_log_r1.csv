@@ -12,3 +12,9 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L4,s03f35,24088,Car,TV4,TV2,3,E6,chinh,co,K1,[R-N01-02] Hop o 41m chi co 4 diem LiDAR (<5 diem) -> xoa hop ma
 1,L4,s01f43,24009,Car,TV4,TV2,3,E3,chinh,co,K1,[R-N01-05] Chieu dai l=3.42m nho hon nguong Car (3.8-5.3m) -> noi len 3.90m
 1,L4,s05f15,24169,Car,TV4,TV2,3,E3,chinh,co,K1,[R-N01-05] Kich thuoc Car 3.27x1.53x1.38m qua nho -> noi ve 3.90x1.75x1.50m
+1,L2,s01f06,10935,Car,TV2,TV3,2,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.38 m (dist=29.5 m; 143 diem; cam09 thay xe that); ha z=-0.82 m
+1,L2,s02f17,10963,Car,TV2,TV3,2,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.37 m (dist=5.5 m; cam06 thay xe sau lan can); ha z=-1.17 m
+1,L2,s01f06,10999,Truck,TV2,TV3,2,E4,chinh,co,T,[R-N01-05] cam06 la xe van cho nguoi mau bac (khong co thung hang; l=5.58 m; h=2.39 m) -> doi Truck thanh Car
+1,L2,s03f25,10988,Car,TV2,TV3,2,E6,chinh,co,PL,[R-N01-01] Hop ma tren bui cay dai phan cach (cam05; 26 diem; dist=26.3 m); da xoa
+1,L2,s03f25,10987,Car,TV2,TV3,2,E2,chinh,co,PL,[R-N01-04] Day hop chim duoi mat duong -0.44 m (dist=29.4 m; cam07 xe do sau dai co); nang z=1.05 m
+1,L2,s03f25,11007,Car,TV2,TV3,2,E2,chinh,co,T,[R-N01-04] Hop tac gia them bi chim -0.34 m (dist=27.8 m; cung kich thuoc/yaw voi 10987); nang z=1.04 m
