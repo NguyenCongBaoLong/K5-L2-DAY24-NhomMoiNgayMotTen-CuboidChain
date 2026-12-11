@@ -5,6 +5,13 @@
 
 Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác giả, K1 và K2 là hai người kiểm khác nhau.
 
+| Bí danh | Họ và tên | Mã học viên | Phần việc tác giả |
+| --- | --- | --- | :---: |
+| TV1 | Bùi Quốc Bình | 2A202603260 | L1 |
+| TV2 | Phạm Võ Quang Hưng | 2A202603259 | L2 |
+| TV3 | Nguyễn Thị Ngọc | 2A202603236 | L3 |
+| TV4 | Nguyễn Công Bảo Long | 2A202603297 | L4 |
+
 | Phần việc | T | K1 vòng 1 | K2 vòng 1 | K1 vòng 2 | K2 vòng 2 |
 | --- | --- | --- | --- | --- | --- |
 | L1 | TV1 | TV2 | TV3 | TV3 | TV2 |

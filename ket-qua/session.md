@@ -10,12 +10,12 @@
 
 ## Vai phụ trách
 
-| Bí danh | Phần việc tác giả | Vai phụ trách |
-| --- | --- | --- |
-| TV1 | L1 | Guideline, mã lỗi và báo cáo cải thiện |
-| TV2 | L2 | Gom audit, snapshot, repo và labkit |
-| TV3 | L3 | Nghiệm thu QC 5, Gold và slide |
-| TV4 | L4 | Trưởng nhóm · Sprint script và cổng QC |
+| Bí danh | Họ và tên | Mã học viên | Phần việc tác giả | Vai phụ trách |
+| --- | --- | --- | --- | --- |
+| TV1 | Bùi Quốc Bình | 2A202603260 | L1 | Guideline, mã lỗi và báo cáo cải thiện |
+| TV2 | Phạm Võ Quang Hưng | 2A202603259 | L2 | Gom audit, snapshot, repo và labkit |
+| TV3 | Nguyễn Thị Ngọc | 2A202603236 | L3 | Nghiệm thu QC 5, Gold và slide |
+| TV4 | Nguyễn Công Bảo Long | 2A202603297 | L4 | Trưởng nhóm · Sprint script và cổng QC |
 
 ## Lịch chuyền vòng 1 (`schedule.csv`)
 

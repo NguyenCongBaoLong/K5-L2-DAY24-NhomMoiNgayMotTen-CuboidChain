@@ -1,6 +1,6 @@
 round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
-2,L1,s02f33,p4,Car,TV1,TV3,2,E2,chinh,co,T,[R-N01-04] Day hop cao +0.26 m vuot nguong v1 (<=0.20 m) tai dist=33.3 m; ha z=-1.00 m va bat occluded=1,khong
+2,L1,s02f33,p4,Car,TV1,TV3,2,E2,chinh,co,T,[R-N01-04] Day hop cao +0.26 m vuot nguong v1 (<=0.20 m) tai dist=33.3 m; ha z=-1.00 m va bat occluded=1,co
 2,L1,s04f16,p1,Car,TV1,TV3,2,E7,chinh,co,T,[R-N01-04] Tam hop lech ve phia truoc cum diem (u=[-2.19; +0.24]); dich tam y=-20.65 m om khit than xe,khong
-2,L1,s02f25,p6,Car,TV1,TV2,3,E2,chinh,co,T,[R-N01-04] Day hop cao +0.21 m vuot nguong v1 (<=0.20 m) lot qua K1; ha z=-1.38 m (bot_err=+0.05 m),khong
+2,L1,s02f25,p6,Car,TV1,TV2,3,E2,chinh,co,T,[R-N01-04] Day hop cao +0.21 m vuot nguong v1 (<=0.20 m) lot qua K1; ha z=-1.38 m (bot_err=+0.05 m),co
 2,L1,s02f39,p6,Car,TV1,TV2,3,E8,nhe,co,T,[R-N01-01] Xe bi che khuat mot phan phia sau p4 tren cam08 (>15%) nhung occluded=0; bat occluded=1,khong
 2,L4,s03f10,24228,Car,TV4,TV2,2,E8,nhe,co,T,[R-N01-01] Xe Car tai dist=22.3 m bi che khuat chi con 8 diem LiDAR nhung occluded=0; bat occluded=1,khong
