@@ -1,6 +1,6 @@
 # Báo cáo cải thiện v1 · Nhóm NhomMoiNgayMotTen
 
-Nguồn: `ket-qua/audit_log_r1.csv`, `ket-qua/audit_log_r2.csv` và bộ snapshot `r0_L1.csv` → `r1_L1_*` → `r2_L1_*`.
+Nguồn: `ket-qua/audit_log_r1.csv`, `ket-qua/audit_log_r2.csv` và bộ snapshot `r0_L1/L4` → `r1_L1/L4_*` → `r2_L1/L4_*`.
 
 ## Bảng tổng hợp kết quả Vòng 1 → Vòng 2 (theo công thức Rubric)
 
@@ -11,7 +11,7 @@ Công thức Rubric: `Tỷ lệ đạt = clamp((số vòng 2 − số vòng 1) /
 | TV1 | L1 | Số lỗi nặng/chính (`E1`–`E7`) còn sót trên 10 hộp ở bản `_T` | `1,73` (9/52 hộp) | `0,70` | `0,59` (3/51 hộp) | `1,00` (100%) | Không còn `E1`, `E3`, `E5`, `E6` và `0` lỗi nặng ở Vòng 2; chi phí sửa từ pre-label (`r0_L1`, 64 hộp) đến `r2_L1_K2` (51 hộp) là `13,6` (tiết kiệm `73,3%`, giữ `38`, sửa `9`, xóa `17`, thêm `4` tính cả đổi lớp/tâm `p16`) |
 | TV2 | L2 | [Chờ số liệu Vòng 1 & 2 của `L2`] | - | - | - | - | Trên `L1` (vai K2 ở Vòng 2), TV2 bắt thêm `1` ca đáy `+0,21 m` (`s02f25 p6`, `E2`) và `1` ca `occluded=0` (`s02f39 p6`, `E8`) |
 | TV3 | L3 | [Chờ số liệu Vòng 1 & 2 của `L3`] | - | - | - | - | Trên `L1` (vai K1 ở Vòng 2), TV3 bắt `1` ca đáy `+0,26 m` (`s02f33 p4`, `E2`) và `1` ca lệch tâm (`s04f16 p1`, `E7`) |
-| TV4 | L4 | [Chờ số liệu Vòng 1 & 2 của `L4`] | - | - | - | - | Chờ đồng bộ `checks.py`, `script_eval` và bộ snapshot/audit của `L4` |
+| TV4 | L4 | Số lỗi nặng/chính (`E1`–`E7`) còn sót trên 10 hộp ở bản `_T` | `0,44` (3/68 hộp) | `0,15` | `0,00` (0/67 hộp) | `1,00` (100%) | Đạt `0` lỗi nặng/chính và `0/67` cờ từ cả 7 luật `checks.py` ở bản khóa `r2_L4_K2.csv` (chỉ bổ sung `1` ca `E8` nhẹ `occluded=1` cho `s03f10 #24228`); chi phí sửa `r0_L4` (192 hộp) → `r2_L4_K2` (67 hộp) là `61,2` (tiết kiệm `8,7%`, xóa 129 hộp ma/dư từ pre-label mặc định) |
 
 ## Ba kết luận có số liệu (trên phần đã hoàn tất `L1`)
 

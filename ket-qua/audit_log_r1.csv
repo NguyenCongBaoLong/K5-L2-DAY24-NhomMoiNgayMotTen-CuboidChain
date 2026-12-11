@@ -9,13 +9,6 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s02f51,p1,Car,TV1,TV3,3,E3,chinh,co,K1,[R-N01-05] K1 thu hep l=3.15 m (<3.80 m chuan Car); khoi phuc l=3.90 m; y=-23.10 m; z=-1.08 m
 1,L1,s04f16,p6,Car,TV1,TV3,3,E3,chinh,co,PL,[R-N01-05] Chieu rong w=1.66 m nho hon chuan Car 1.70 m lot qua K1; chinh w=1.78 m
 1,L1,s02f39,p2,Car,TV1,TV3,3,E3,chinh,co,PL,[R-N01-05] Kich thuoc l=3.50 m va w=1.69 m duoi chuan Car lot qua K1; chinh l=4.05 m; w=1.75 m; y=21.45 m
-1,L1,s04f16,p15,Car,TV1,TV2,2,E1,nang,co,PL,[R-N01-03] yaw=86.9 deg nguoc dau voi luong xe di toi (-y ~ 270 deg) tren cam03; chinh 270 deg va ha z=-1.05 m
-1,L1,s02f33,p7,Cyclist,TV1,TV2,2,E1,chinh,co,PL,[R-N01-03] yaw=298.0 deg lech ~28 deg so voi lan phai cam03; xoay ve 270 deg (4.7124 rad)
-1,L1,s02f33,p3,Car,TV1,TV2,2,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.33 m (gz=-2.03 m); ha z=-1.21 m va keo l=4.25 m
-1,L1,s02f51,p9,Pedestrian,TV1,TV2,2,E6,chinh,co,PL,[R-N01-01] Hop ma tren tu dien trang tai dai phan cach (cam07/cam08, bot_err=+0.47 m); da xoa
-1,L1,s02f39,p6,Car,TV1,TV2,2,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.30 m (gz=-1.41 m) va w=1.65 m; ha z=-0.60 m, w=1.80 m
-1,L1,s02f25,p15,Cyclist,TV1,TV3,3,E6,chinh,co,PL,[R-N01-01] Hop ma tren bui cay dai phan cach (x=12.96, y=19.27, cam05/cam09) lot qua K1; da xoa
-1,L1,s02f33,,Car,TV1,TV3,3,E5,chinh,co,T,[R-N01-02] Thieu xe van trang phia sau p2 tren cam09 (dist=32.3 m, 156 diem LiDAR) lot qua K1; da them a1
-1,L1,s02f51,p1,Car,TV1,TV3,3,E3,chinh,co,K1,[R-N01-05] K1 thu hep l=3.15 m (<3.80 m chuan Car); khoi phuc l=3.90 m, y=-23.10 m, z=-1.08 m
-1,L1,s04f16,p6,Car,TV1,TV3,3,E3,chinh,co,PL,[R-N01-05] Chieu rong w=1.66 m nho hon chuan Car 1.70 m lot qua K1; chinh w=1.78 m
-1,L1,s02f39,p2,Car,TV1,TV3,3,E3,chinh,co,PL,[R-N01-05] Kich thuoc l=3.50 m, w=1.69 m duoi chuan Car lot qua K1; chinh l=4.05 m, w=1.75 m, y=21.45 m
+1,L4,s03f35,24088,Car,TV4,TV2,3,E6,chinh,co,K1,[R-N01-02] Hop o 41m chi co 4 diem LiDAR (<5 diem) -> xoa hop ma
+1,L4,s01f43,24009,Car,TV4,TV2,3,E3,chinh,co,K1,[R-N01-05] Chieu dai l=3.42m nho hon nguong Car (3.8-5.3m) -> noi len 3.90m
+1,L4,s05f15,24169,Car,TV4,TV2,3,E3,chinh,co,K1,[R-N01-05] Kich thuoc Car 3.27x1.53x1.38m qua nho -> noi ve 3.90x1.75x1.50m
