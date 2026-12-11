@@ -41,4 +41,4 @@ Task CVAT của mỗi phần việc nằm trên máy tác giả. K1 rồi K2 san
 
 - Vòng 2: giữ tác giả và frame, đổi chỗ K1/K2 bằng `session.py --round 2` (ghi vào `schedule_r2.csv` lúc 16:25).
 - Nhóm làm từ xa: K1/K2 vòng 1 của L2 sửa trên bản CSV. Trước vòng 2, task 44 được đồng bộ đúng bằng `r1_L2_K2.csv` (xóa `10988`, cập nhật 13 hộp) để vòng 2 xuất phát từ bản v0 đã khóa.
-- Cổng QC vòng 2 của L2 (`checks.py`, 7 luật): 13 cờ trên 66 hộp trong 50 m → 1 cờ sau lượt tác giả. Cờ giữ lại: `s01f46 #10949` `R_YAW_PCA` (33 điểm, lệch trục 35,6°), lý do: quá thưa để tin trục PCA, chờ soi camera.
+- Cổng QC vòng 2 của L2 (`checks.py`, 7 luật): 13 cờ trên 66 hộp trong 50 m → 1 cờ sau lượt tác giả. Cờ giữ lại: `s01f46 #10949` `R_YAW_PCA` (33 điểm, lệch trục 35,6°) là cờ nhầm: soi cam01/cam03 thấy đuôi xe trắng có đèn phanh, đầu xe hướng ra xa (cùng chiều, yaw 272,5° đúng); xe bị sedan đen phía trước che nửa dưới nên ít điểm. Đã bật `occluded=1` theo `[R-N01-01]`.
