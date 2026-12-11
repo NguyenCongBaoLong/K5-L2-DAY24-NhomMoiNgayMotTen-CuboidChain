@@ -1,0 +1,61 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC001,L1,s02f25,p1,Car,8.3,,,,,,
+QC002,L1,s02f25,p3,Car,42.7,,,,,,
+QC003,L1,s02f25,p7,Car,20.1,,,,,,
+QC004,L1,s02f25,p12,Car,34.7,,,,,,
+QC005,L1,s02f33,p1,Car,7.2,,,,,,
+QC006,L1,s02f33,p7,Cyclist,33.2,,,,,,
+QC007,L1,s02f39,p1,Car,31.5,,,,,,
+QC008,L1,s02f51,p4,Car,27.2,,,,,,
+QC009,L1,s02f51,p5,Car,40.4,,,,,,
+QC010,L1,s04f16,p1,Car,21.6,,,,,,
+QC011,L1,s04f16,p3,Car,15.9,,,,,,
+QC012,L1,s04f16,p7,Car,9.8,,,,,,
+QC013,L1,s04f16,p8,Car,38.2,,,,,,
+QC014,L1,s04f16,p11,Car,17.6,,,,,,
+QC015,L1,s05f58,p1,Car,30.1,,,,,,
+QC016,L2,s01f06,10933,Car,43.0,,,,,,
+QC017,L2,s01f06,10940,Car,37.7,,,,,,
+QC018,L2,s01f06,11001,Truck,39.2,,,,,,
+QC019,L2,s01f46,10944,Car,22.3,,,,,,
+QC020,L2,s01f46,10946,Car,39.5,,,,,,
+QC021,L2,s01f46,10948,Cyclist,25.2,,,,,,
+QC022,L2,s01f46,10949,Car,29.3,,,,,,
+QC023,L2,s01f46,10950,Cyclist,20.2,,,,,,
+QC024,L2,s01f46,10953,Cyclist,20.9,,,,,,
+QC025,L2,s02f17,10964,Car,11.4,,,,,,
+QC026,L2,s02f17,10972,Car,29.0,,,,,,
+QC027,L2,s02f17,11005,Pedestrian,22.3,,,,,,
+QC028,L2,s02f26,10978,Car,27.1,,,,,,
+QC029,L2,s03f25,10985,Car,26.7,,,,,,
+QC030,L2,s04f45,10991,Car,7.1,,,,,,
+QC031,L3,s01f14,5572,Car,48.0,,,,,,
+QC032,L3,s01f14,5576,Car,31.9,,,,,,
+QC033,L3,s01f14,5578,Car,22.5,,,,,,
+QC034,L3,s01f59,5606,Cyclist,38.0,,,,,,
+QC035,L3,s01f59,5613,Cyclist,18.7,,,,,,
+QC036,L3,s01f59,5729,Cyclist,25.4,,,,,,
+QC037,L3,s04f47,5638,Car,7.6,,,,,,
+QC038,L3,s04f47,5641,Car,23.6,,,,,,
+QC039,L3,s05f11,5675,Car,47.5,,,,,,
+QC040,L3,s05f11,5677,Car,27.6,,,,,,
+QC041,L3,s05f11,5688,Pedestrian,26.7,,,,,,
+QC042,L3,s05f11,5692,Car,45.3,,,,,,
+QC043,L3,s05f11,5693,Car,32.8,,,,,,
+QC044,L3,s05f24,5703,Car,16.5,,,,,,
+QC045,L3,s05f24,5727,Cyclist,46.3,,,,,,
+QC046,L4,s01f43,24193,Pedestrian,18.2,khong_dat,E3,chinh,R-N01-05,no,Pedestrian 24193 l=1.00 m vuot Bang 4.3 (l<=0.90 m); TV3 kiem
+QC047,L4,s01f43,24194,Car,38.6,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC048,L4,s01f43,24197,Cyclist,9.5,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC049,L4,s01f43,24200,Cyclist,14.3,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC050,L4,s02f20,24206,Car,15.7,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC051,L4,s02f20,24207,Cyclist,8.8,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC052,L4,s02f20,24213,Car,32.8,khong_dat,E3,chinh,R-N01-05,no,Car 24213 3.73x1.66 m duoi chuan Bang 4.3 (l>=3.80; w>=1.70); xe bi Mercedes che tren cam01 nhung occluded=0 (E8 kem theo); TV3 kiem
+QC053,L4,s03f10,24221,Car,6.1,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC054,L4,s03f10,24225,Car,38.6,khong_dat,E3,chinh,R-N01-05,no,Car 24225 l=3.67 m duoi chuan Bang 4.3 (l>=3.80); xe bi Mercedes che tren cam01 nhung occluded=0 (E8 kem theo); TV3 kiem
+QC055,L4,s03f10,24228,Car,22.3,dat,,,,no,Car 24228 occluded=1 dung (8 diem; bi xe ban tai che); TV3 kiem
+QC056,L4,s03f35,24232,Car,30.1,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC057,L4,s05f15,24241,Car,31.8,khong_dat,E8,nhe,R-N01-01,no,Car 24241 bi xe be phia truoc che >=15% tren cam01 nhung occluded=0; TV3 kiem
+QC058,L4,s05f15,24242,Car,16.9,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC059,L4,s05f15,24244,Car,42.9,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
+QC060,L4,s05f15,24245,Car,20.8,khong_dat,E8,nhe,R-N01-01,no,Car 24245 nua duoi bi bui cay dai phan cach che tren cam09 (diem chi o phan tren; zspan 0.45 m) nhung occluded=0; TV3 kiem

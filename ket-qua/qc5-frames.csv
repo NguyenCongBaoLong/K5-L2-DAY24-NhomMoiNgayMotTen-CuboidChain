@@ -1,0 +1,10 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s05f58,,chua_quet,,,,,,,,,2 hộp trong 50 m; frame thưa nhất
+L1,s02f51,,chua_quet,,,,,,,,,6 hộp trong 50 m; bốc ngẫu nhiên
+L2,s03f25,,chua_quet,,,,,,,,,6 hộp trong 50 m; frame thưa nhất
+L2,s01f46,,chua_quet,,,,,,,,,18 hộp trong 50 m; bốc ngẫu nhiên
+L3,s04f47,,chua_quet,,,,,,,,,11 hộp trong 50 m; frame thưa nhất
+L3,s04f59,,chua_quet,,,,,,,,,12 hộp trong 50 m; bốc ngẫu nhiên
+L4,s03f35,F-L4-01,xac_minh,Pedestrian,13.0,E5,nang,R-N01-02,cam09: nguoi deo balo cam dung sau xe trang 24231 canh bac via he; LiDAR cum ~130 diem 0.8x0.8 m tai x=-8.4 y=9.9 cao 1.71 m; khong nam trong hop nao,TV3,,3 hop trong 50 m; frame thua nhat; thieu vat <=30 m
+L4,s03f35,F-L4-02,xac_minh,Cyclist,36.3,E5,chinh,R-N01-02,cam01: nguoi di xe dap ao trang mep phai duong ngang tam Mercedes 24232; LiDAR cum 28 diem 0.8x1.2 m tai x=-7.2 y=-35.8 tach khoi cot den x=-8.8,TV3,,thieu vat 30-50 m
+L4,s03f47,,da_quet,,,,,,cam01/cam09/cam05/cam07 doi chieu 6 hop (4 Car; 2 Cyclist) khong thay vat thieu trong 50 m,TV3,,6 hộp trong 50 m; bốc ngẫu nhiên; khong phat hien E5
