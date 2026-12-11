@@ -31,18 +31,18 @@
 ### A. Vòng 1 (`ket-qua/script_eval_r1.json` · Đủ cả 4 phần việc `L1`–`L4`, 8 snapshot)
 
 - **Tổng hợp:**
-  - Số dòng audit đối chiếu được: **`26`** (ngoài mẫu: `1` dòng `E5` không có hộp tại `s02f33` của `L1`).
-  - Tổng cờ duy nhất: **`86`** · Số cờ khớp audit: **`16`**.
-  - **Recall tổng:** `16 / 26 = 0,615` (`61,5%`).
-  - **Precision tối thiểu:** `16 / 86 = 0,186` (`18,6%`).
+  - Số dòng audit đối chiếu được: **`35`** (ngoài mẫu: `2` dòng `E5` không có hộp tại `s02f33` của `L1` và `L3`).
+  - Tổng cờ duy nhất: **`86`** · Số cờ khớp audit: **`19`**.
+  - **Recall tổng:** `19 / 35 = 0,543` (`54,3%`).
+  - **Precision tối thiểu:** `19 / 86 = 0,221` (`22,1%`).
 
 | Mã lỗi | Audit (`mẫu số recall`) | Cờ (`mẫu số precision`) | Khớp (`tử số`) | Recall | Precision tối thiểu | Giải thích |
 | :---: | ---: | ---: | ---: | ---: | ---: | --- |
-| `E1` | 2 | 2 | 0 | `0 / 2 = 0,000` | `0 / 2 = 0,000` | 1 ca `s04f16 p15` là ngược đầu `180°` (PCA không phân biệt đầu/đuôi nếu không có camera), 1 ca `s02f33 p7` là `Cyclist` lệch `28°` (`< 35°`). 2 cờ `R_YAW_PCA` trên `L2` (`s01f46 10949`) là cờ nhầm do cụm điểm chỉ thấy một phần thân xe. |
-| `E2` | 11 | 78 | 11 | `11 / 11 = 1,000` | `11 / 78 = 0,141` | Bắt **`100%`** lỗi `E2` trong audit toàn nhóm (`L1`–`L4`). `67` cờ còn lại chủ yếu là các hộp có độ hở `+0,21` đến `+0,29 m` (đạt v0 `≤ 0,30 m` nhưng vượt ngưỡng siết `≤ 0,20 m` của `DX-01` → bằng chứng thực tế để áp dụng `DX-01` ở Vòng 2). |
-| `E3` | 5 | 1 | 1 | `1 / 5 = 0,200` | `1 / 1 = 1,000` | Bắt trúng `s02f51 p1` (`l = 3,15 m`). 4 ca bỏ sót (`l = 3,27–3,50 m` hoặc `w = 1,66–1,69 m`) nằm trong dải nới `±15%` của `R_SIZE`. |
-| `E4` | 1 | 0 | 0 | `0 / 1 = 0,000` | `null` (`0 / 0`) | `0` cờ nên mẫu số precision = `0` (`null`); phân biệt `Truck`/`Car` van chở người cần ảnh camera (`s01f06 10999`). |
-| `E6` | 7 | 5 | 4 | `4 / 7 = 0,571` | `4 / 5 = 0,800` | **`R_GROUND_GHOST` đạt `2 / 2 = 1,000` (`100%`) precision** (bắt trúng `s04f59 5669` và `s05f24 5714` trên `L3`), `R_PTS` bắt trúng `2 / 3` (`s03f35 24088`, `s01f59 5610`). 3 ca bỏ sót là hộp ma trên vật cứng (tủ điện, bụi cây) cần đối chiếu camera (`DX-02`). |
+| `E1` | 2 | 2 | 0 | `0 / 2 = 0,000` | `0 / 2 = 0,000` | 1 ca `s04f16 p15` là ngược đầu `180°` (PCA không phân biệt đầu/đuôi nếu không có camera), 1 ca `s02f33 p7` là `Cyclist` lệch `28°` (`< 35°`). `2` cờ `R_YAW_PCA` trên `L2` (`s01f46 10949`) là cờ nhầm do cụm điểm chỉ thấy một phần thân xe (đã xác minh camera ở `bf6ada3`). |
+| `E2` | 14 | 78 | 14 | `14 / 14 = 1,000` | `14 / 78 = 0,179` | Bắt **`100%`** lỗi `E2` trong audit toàn nhóm (`L1`–`L4`). `64` cờ còn lại chủ yếu là các hộp có độ hở `+0,21` đến `+0,29 m` (đạt v0 `≤ 0,30 m` nhưng vượt ngưỡng siết `≤ 0,20 m` của `DX-01` → bằng chứng thực tế để áp dụng `DX-01` ở Vòng 2). |
+| `E3` | 5 | 1 | 1 | `1 / 5 = 0,200` | `1 / 1 = 1,000` | Bắt trúng `s02f51 p1` (`l = 3,15 m`). `4` ca bỏ sót (`l = 3,27–3,50 m` hoặc `w = 1,66–1,69 m`) nằm trong dải nới `±15%` của `R_SIZE`. |
+| `E4` | 2 | 0 | 0 | `0 / 2 = 0,000` | `null` (`0 / 0`) | `0` cờ nên mẫu số precision = `0` (`null`); phân biệt `Truck`/`Car` van chở người cần ảnh camera. |
+| `E6` | 12 | 5 | 4 | `4 / 12 = 0,333` | `4 / 5 = 0,800` | **`R_GROUND_GHOST` đạt `2 / 2 = 1,000` (`100%`) precision** (bắt trúng `s04f59 5669` và `s05f24 5714` trên `L3`), `R_PTS` bắt trúng `2 / 3` (`s03f35 24088`, `s01f59 5610`). `8` ca bỏ sót là hộp ma trên vật cứng (tủ điện, bụi cây, dải phân cách) cần đối chiếu camera (`DX-02`). |
 
 ### B. Vòng 2 (`ket-qua/script_eval_r2.json` · 4 snapshot: `r2_L1_T`, `r2_L1_K1`, `r2_L4_T`, `r2_L4_K1`)
 
