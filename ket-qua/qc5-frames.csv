@@ -1,8 +1,8 @@
 lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
-L1,s05f58,,chua_quet,,,,,,,,,2 hộp trong 50 m; frame thưa nhất
-L1,s02f51,,chua_quet,,,,,,,,,6 hộp trong 50 m; bốc ngẫu nhiên
-L2,s03f25,,chua_quet,,,,,,,,,6 hộp trong 50 m; frame thưa nhất
-L2,s01f46,,chua_quet,,,,,,,,,18 hộp trong 50 m; bốc ngẫu nhiên
+L1,s05f58,,da_quet,,,,,,cam01/cam09/cam05/cam07 doi chieu voi hop r2_K2: 2 hop (truoc va sau) khop; khong thay vat thieu trong 50 m,TV3,,2 hộp trong 50 m; frame thưa nhất; khong phat hien E5
+L1,s02f51,,da_quet,,,,,,cam01/cam09/cam05/cam07 doi chieu voi hop r2_K2: 6 hop khop cam01/cam09; khong thay vat thieu trong 50 m,TV3,,6 hộp trong 50 m; bốc ngẫu nhiên; khong phat hien E5
+L2,s03f25,,da_quet,,,,,,cam01/cam09/cam05/cam07 doi chieu voi hop r2_K2: xe dap do o via he khong co nguoi lai (khong gan nhan); khong thay vat thieu trong 50 m,TV3,,6 hộp trong 50 m; frame thưa nhất; khong phat hien E5
+L2,s01f46,,da_quet,,,,,,cam01/cam09/cam05/cam07 doi chieu voi hop r2_K2: van China Post sat ego da co hop 10958 Truck; khong thay vat thieu trong 50 m,TV3,,18 hộp trong 50 m; bốc ngẫu nhiên; khong phat hien E5
 L3,s04f47,F-L3-01,xac_minh,Car,46.4,E5,chinh,R-N01-02,cam03: xe trang phia sau Car 5639 lech phai; LiDAR cung duoi xe 37 diem 1.6x1.3 m tai x=-3.1 y=-46.4 cao ~1.1 m; khong nam trong hop nao,TV2,,11 hop trong 50 m; frame thua nhat; thieu vat 30-50 m
 L3,s04f47,F-L3-02,xac_minh,Car,46.5,E5,chinh,R-N01-02,cam03: xe trang ben trai Car 5639; LiDAR cung duoi xe 36 diem 1.5x1.3 m tai x=0.5 y=-46.6; khong nam trong hop nao,TV2,,thieu vat 30-50 m
 L3,s04f47,F-L3-03,xac_minh,Cyclist,39.9,E5,chinh,R-N01-02,cam01/cam03: nguoi doi mu trang di xe may sau lan can ben trai; LiDAR cum 19 diem 0.8x1.0 m tai x=13.2 y=-37.7 (than tren lo tren lan can); khong nam trong hop nao,TV2,,"thieu vat 30-50 m; Car 5648/5652 (x~12 y=-23..-29) gan nhu khong co diem va cam01 thay mat duong trong - nghi hop ma, ngoai mau QC"
