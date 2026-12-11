@@ -6,3 +6,9 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L4,s03f10,24228,Car,TV4,TV2,2,E8,nhe,co,T,[R-N01-01] Xe Car tai dist=22.3 m bi che khuat chi con 8 diem LiDAR nhung occluded=0; bat occluded=1,khong
 2,L2,s03f25,10986,Car,TV2,TV4,2,E3,chinh,co,T,[R-N01-05] Kich thuoc Car 3.45x1.60x1.42 m duoi chuan Bang 4.3 (l>=3.80; w>=1.70); noi ve 3.85x1.72x1.48 m va giu nguyen day,khong
 2,L2,s01f06,10935,Car,TV2,TV4,2,E3,chinh,co,T,[R-N01-05] Kich thuoc Car 3.54x1.69x1.50 m duoi chuan Bang 4.3 (l>=3.80; w>=1.70); noi ve 3.85x1.72x1.50 m,khong
+2,L2,s01f46,10949,Car,TV2,TV3,3,E8,nhe,co,K1,[R-N01-01] Tac gia da bat occluded=1 (xe trang sau sedan den; con 34 diem tai dist=29.3 m) nhung r2_L2_K1 lam tren ban T cu nen tra ve 0; bat lai occluded=1,khong
+2,L2,s03f25,10986,Car,TV2,TV3,3,E8,nhe,co,PL,[R-N01-01] Nua duoi xe bi bui cay dai phan cach che (>=15%) tren cam09 tai dist=32.3 m nhung occluded=0 tu pre-label; bat occluded=1,khong
+2,L2,s01f06,10940,Car,TV2,TV3,3,E8,nhe,co,PL,[R-N01-01] Xe phia sau bi xe trang gan hon che gan het tren cam09 (11 diem tai dist=37.7 m) nhung occluded=0; bat occluded=1,khong
+2,L2,s02f17,10972,Car,TV2,TV3,3,E8,nhe,co,PL,[R-N01-01] Xe phia truoc bi sedan den che phan lon tren cam01 (28 diem tai dist=29.0 m) nhung occluded=0; bat occluded=1,khong
+2,L2,s03f25,11007,Car,TV2,TV3,3,E8,nhe,co,T,[R-N01-01] Xe do sau than cay va bui cay ben trai tren cam07 (40 diem tai dist=27.8 m) nhung occluded=0; bat occluded=1,khong
+2,L2,s01f46,10959,Car,TV2,TV3,3,E8,nhe,co,PL,[R-N01-01] Xe phia truoc bi xe trang gan hon che gan het tren cam03 (dist=20.4 m) nhung occluded=0; bat occluded=1,khong
