@@ -26,3 +26,13 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L3,s01f59,5610,Car,TV3,TV4,2,E6,chinh,co,PL,[R-N01-02] Hop o dist=36.5 m chi co 3 diem LiDAR (<5 diem); da xoa hop ma
 1,L3,s04f59,5669,Car,TV3,TV4,2,E6,chinh,co,PL,[R-N01-01] Hop ma om mat dat tai dist=21.4 m (24 diem nhung >85% sat nen); da xoa
 1,L3,s05f24,5714,Car,TV3,TV4,2,E6,chinh,co,PL,[R-N01-01] Hop ma om mat dat tai dist=34.7 m (12 diem nhung >85% sat nen); da xoa
+1,L3,s01f14,,Bus,TV3,TV1,3,E5,nang,co,T,[R-N01-02] Thieu xe buyt trang-xanh phia truoc tren cam03 (dist=28.5 m <= 30 m; 564 diem LiDAR) lot qua T va K1; da them hop 5730
+1,L3,s04f59,5665,Cyclist,TV3,TV1,3,E4,chinh,co,PL,[R-N01-05] Xe may/scooter tren lan phai cam03 bi gan nhan Car (3.61x1.65x1.50 m; cum diem 0.81x1.15 m) lot qua K1; doi thanh Cyclist 1.95x0.85x1.70 m
+1,L3,s04f59,5667,Car,TV3,TV1,3,E6,chinh,co,PL,[R-N01-01] Hop ma nam ngang qua lan trong/dai phan cach tren cam03 (dist=39.1 m; chi 4 diem than xe) lot qua K1; da xoa
+1,L3,s01f14,5591,Car,TV3,TV1,3,E6,chinh,co,PL,[R-N01-01] Hop ma trong bui cay via he phai tren cam01/cam07 (x=-15.12; y=-14.81; khong co xe tren duong) lot qua K1; da xoa
+1,L3,s01f14,5592,Car,TV3,TV1,3,E6,chinh,co,PL,[R-N01-01] Hop ma trong hang rao cay phai tren cam03 (x=-7.09; y=-20.93; l=3.29 m; bot_err=+0.21 m) lot qua K1; da xoa
+1,L3,s01f59,5633,Car,TV3,TV1,3,E6,chinh,co,PL,[R-N01-01] Hop ma trong bui cay phai tren cam01/cam07 (dist=34.3 m; chi 5 diem than xe; be=-0.25 m) lot qua K1; da xoa
+1,L3,s05f24,5724,Car,TV3,TV1,3,E6,chinh,co,PL,[R-N01-01] Hop ma tren tham co via he phai cam03 (chi 5 diem tren -1.8 m; z<=-1.36 m) lot qua K1; da xoa
+1,L3,s05f24,5726,Pedestrian,TV3,TV1,3,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.30 m (gz=-2.03 m; dist=43.8 m) lot qua K1; ha z=-1.14 m
+1,L3,s05f11,5674,Car,TV3,TV1,3,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.29 m (gz=-1.83 m; cam01/cam03) lot qua K1; ha z=-1.07 m
+1,L3,s01f59,5599,Car,TV3,TV1,3,E2,chinh,co,PL,[R-N01-04] Day hop cao +0.24 m (gz=-1.80 m) va h=1.37 m < 1.40 m chuan Car; ha z=-1.08 m va chinh h=1.45 m

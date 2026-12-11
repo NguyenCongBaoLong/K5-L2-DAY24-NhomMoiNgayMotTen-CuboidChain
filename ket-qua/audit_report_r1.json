@@ -14,6 +14,11 @@
       "tac_gia": "TV2",
       "ma_loi": "E4",
       "so_loi": 1
+    },
+    {
+      "tac_gia": "TV3",
+      "ma_loi": "E5",
+      "so_loi": 1
     }
   ],
   "loi_con_ton_sau_k1": [
@@ -36,6 +41,26 @@
       "k1": "TV3",
       "ma_loi": "E2",
       "so_loi": 3
+    },
+    {
+      "k1": "TV4",
+      "ma_loi": "E2",
+      "so_loi": 3
+    },
+    {
+      "k1": "TV4",
+      "ma_loi": "E4",
+      "so_loi": 1
+    },
+    {
+      "k1": "TV4",
+      "ma_loi": "E5",
+      "so_loi": 1
+    },
+    {
+      "k1": "TV4",
+      "ma_loi": "E6",
+      "so_loi": 5
     }
   ]
 }
