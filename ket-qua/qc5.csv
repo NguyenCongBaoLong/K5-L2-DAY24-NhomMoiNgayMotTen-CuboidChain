@@ -29,21 +29,21 @@ QC027,L2,s02f17,11005,Pedestrian,22.3,,,,,,
 QC028,L2,s02f26,10978,Car,27.1,,,,,,
 QC029,L2,s03f25,10985,Car,26.7,,,,,,
 QC030,L2,s04f45,10991,Car,7.1,,,,,,
-QC031,L3,s01f14,5572,Car,48.0,,,,,,
-QC032,L3,s01f14,5576,Car,31.9,,,,,,
-QC033,L3,s01f14,5578,Car,22.5,,,,,,
-QC034,L3,s01f59,5606,Cyclist,38.0,,,,,,
-QC035,L3,s01f59,5613,Cyclist,18.7,,,,,,
-QC036,L3,s01f59,5729,Cyclist,25.4,,,,,,
-QC037,L3,s04f47,5638,Car,7.6,,,,,,
-QC038,L3,s04f47,5641,Car,23.6,,,,,,
-QC039,L3,s05f11,5675,Car,47.5,,,,,,
-QC040,L3,s05f11,5677,Car,27.6,,,,,,
-QC041,L3,s05f11,5688,Pedestrian,26.7,,,,,,
-QC042,L3,s05f11,5692,Car,45.3,,,,,,
-QC043,L3,s05f11,5693,Car,32.8,,,,,,
-QC044,L3,s05f24,5703,Car,16.5,,,,,,
-QC045,L3,s05f24,5727,Cyclist,46.3,,,,,,
+QC031,L3,s01f14,5572,Car,48.0,khong_dat,E8,nhe,R-N01-01,no,Car 5572 sau hang rao cay tren cam09: rao che nua duoi xe (>=15%) nhung occluded=0; vi tri/kich thuoc/huong khop; TV2 kiem
+QC032,L3,s01f14,5576,Car,31.9,khong_dat,E8,nhe,R-N01-01,no,Car 5576 sau hang rao cay va bi xe xanh ben canh che mot phan tren cam09 (195 diem) nhung occluded=0; TV2 kiem
+QC033,L3,s01f14,5578,Car,22.5,khong_dat,E6,chinh,R-N01-01,no,Car 5578 dat tren bui cay/cay dai phan cach: cam09 va cam05 khong thay xe nao; diem trai 2.6 m rong cao toi 2.48 m (tan cay) -> hop ma; TV2 kiem
+QC034,L3,s01f59,5606,Cyclist,38.0,dat,,,,no,Hai nguoi di xe hai banh tren cam01 o 38 m; lop Cyclist dung; kich thuoc trong Bang 4.3; huong khong doc ro o do phan giai nay; TV2 kiem
+QC035,L3,s01f59,5613,Cyclist,18.7,khong_dat,E6,chinh,R-N01-01,no,Cyclist 5613 dat tren goc cay ven duong: cam09 chi thay cay/via he khong co nguoi; cam05 bi xe ben canh che; 327 diem cao toi 2.39 m -> hop ma; TV2 kiem
+QC036,L3,s01f59,5729,Cyclist,25.4,khong_dat,E1,nang,R-N01-03,no,Cyclist 5729 nguoi ao vang di xe may tren cam08 huong sang trai nhung dau hop (canh do) o ben phai -> nguoc 180 do; xe con bi than cay va bui che mot phan nhung occluded=0 (E8 kem theo); TV2 kiem
+QC037,L3,s04f47,5638,Car,7.6,dat,,,,no,Khop camera va LiDAR (SUV BMW): day cham ground_z; kich thuoc trong Bang 4.3; huong dung; TV2 kiem
+QC038,L3,s04f47,5641,Car,23.6,dat,,,,no,Khop camera va LiDAR (sedan phia truoc): day cham ground_z; kich thuoc trong Bang 4.3; huong dung; TV2 kiem
+QC039,L3,s05f11,5675,Car,47.5,dat,,,,no,Khop camera va LiDAR (xe nho): dau xe ben trai khop canh do; kich thuoc trong Bang 4.3; TV2 kiem
+QC040,L3,s05f11,5677,Car,27.6,dat,,,,no,Khop camera va LiDAR (xe trang): day cham ground_z; kich thuoc trong Bang 4.3; TV2 kiem
+QC041,L3,s05f11,5688,Pedestrian,26.7,khong_dat,E3,chinh,R-N01-05,no,Pedestrian 5688 l=0.94 m vuot Bang 4.3 (l<=0.90 m); diem LiDAR chi trai 0.42 m; huong chua chac (nguoi co the di sang trai trong khi dau hop ben phai) - can soi lai; TV2 kiem
+QC042,L3,s05f11,5692,Car,45.3,dat,,,,no,Car 5692 o 45 m: LiDAR co cung mat xe trong hop (y~43.3); cam09 thay xe toi giua bui hoa do va xe trang; kich thuoc trong Bang 4.3; huong khong xac minh duoc o 45 m; TV2 kiem
+QC043,L3,s05f11,5693,Car,32.8,khong_dat,E3,chinh,R-N01-05,no,Car 5693 (taxi trang tren cam06) 3.69x1.64 m duoi chuan Bang 4.3 (l>=3.80; w>=1.70) va ngan hon xe thuc (~4.7 m); occluded=1 nhung xe khong bi che (E8 kem theo); huong dung; TV2 kiem
+QC044,L3,s05f24,5703,Car,16.5,khong_dat,E6,chinh,R-N01-01,no,Car 5703 dat tren hang xe dap cong cong do canh hang rao (cam07); khong co o to -> hop ma; TV2 kiem
+QC045,L3,s05f24,5727,Cyclist,46.3,khong_dat,E1,nang,R-N01-03,no,Cyclist 5727 xe may giao hang tren cam07 chay sang trai (thung hang o duoi xe ben phai) nhung dau hop (canh do) ben phai -> nguoc 180 do; diem keo dai 2.68 m sau hop (lech tam); TV2 kiem
 QC046,L4,s01f43,24193,Pedestrian,18.2,khong_dat,E3,chinh,R-N01-05,no,Pedestrian 24193 l=1.00 m vuot Bang 4.3 (l<=0.90 m); TV3 kiem
 QC047,L4,s01f43,24194,Car,38.6,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
 QC048,L4,s01f43,24197,Cyclist,9.5,dat,,,,no,Khop camera va LiDAR: day cham ground_z; kich thuoc trong Bang 4.3; TV3 kiem
