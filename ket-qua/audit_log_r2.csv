@@ -4,3 +4,5 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L1,s02f25,p6,Car,TV1,TV2,3,E2,chinh,co,T,[R-N01-04] Day hop cao +0.21 m vuot nguong v1 (<=0.20 m) lot qua K1; ha z=-1.38 m (bot_err=+0.05 m),co
 2,L1,s02f39,p6,Car,TV1,TV2,3,E8,nhe,co,T,[R-N01-01] Xe bi che khuat mot phan phia sau p4 tren cam08 (>15%) nhung occluded=0; bat occluded=1,khong
 2,L4,s03f10,24228,Car,TV4,TV2,2,E8,nhe,co,T,[R-N01-01] Xe Car tai dist=22.3 m bi che khuat chi con 8 diem LiDAR nhung occluded=0; bat occluded=1,khong
+2,L2,s03f25,10986,Car,TV2,TV4,2,E3,chinh,co,T,[R-N01-05] Kich thuoc Car 3.45x1.60x1.42 m duoi chuan Bang 4.3 (l>=3.80; w>=1.70); noi ve 3.85x1.72x1.48 m va giu nguyen day,khong
+2,L2,s01f06,10935,Car,TV2,TV4,2,E3,chinh,co,T,[R-N01-05] Kich thuoc Car 3.54x1.69x1.50 m duoi chuan Bang 4.3 (l>=3.80; w>=1.70); noi ve 3.85x1.72x1.50 m,khong
