@@ -12,3 +12,8 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L2,s02f17,10972,Car,TV2,TV3,3,E8,nhe,co,PL,[R-N01-01] Xe phia truoc bi sedan den che phan lon tren cam01 (28 diem tai dist=29.0 m) nhung occluded=0; bat occluded=1,khong
 2,L2,s03f25,11007,Car,TV2,TV3,3,E8,nhe,co,T,[R-N01-01] Xe do sau than cay va bui cay ben trai tren cam07 (40 diem tai dist=27.8 m) nhung occluded=0; bat occluded=1,khong
 2,L2,s01f46,10959,Car,TV2,TV3,3,E8,nhe,co,PL,[R-N01-01] Xe phia truoc bi xe trang gan hon che gan het tren cam03 (dist=20.4 m) nhung occluded=0; bat occluded=1,khong
+2,L3,s01f59,5622,Car,TV3,TV1,2,E6,chinh,co,PL,[R-N01-01] Hop ma trong bui cay do/xanh via he tren cam08/cam09 (x=-9.83; y=11.06; cam chi thay bui cay va xe may #5729); da xoa,khong
+2,L3,s01f59,5631,Car,TV3,TV1,2,E6,chinh,co,PL,[R-N01-01] Hop ma tren bai xe dap xanh/vang via he phai cam01 (x=-12.32; y=-12.88; h=1.32 m); da xoa,khong
+2,L3,s01f59,5607,Car,TV3,TV1,2,E3,chinh,co,PL,[R-N01-05] Ca 3 chieu Car 3.56x1.60x1.38 m duoi chuan Bang 4.3 (3.80x1.70x1.40 m); noi ve 3.85x1.72x1.44 m va giu day -1.71 m,khong
+2,L3,s01f14,5574,Car,TV3,TV1,2,E3,chinh,co,PL,[R-N01-05] Kich thuoc Car 3.56x1.58x1.45 m duoi chuan Bang 4.3 (l>=3.80; w>=1.70); noi ve 3.85x1.72x1.45 m,khong
+2,L3,s05f11,5686,Car,TV3,TV1,2,E8,nhe,co,PL,[R-N01-01] Xe bi che khuat mot phan phia sau #5676 tren cam03 (dist=32.3 m; 44 diem) nhung occluded=0; bat occluded=1,khong
