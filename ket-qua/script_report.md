@@ -2,9 +2,7 @@
 
 - **Phụ trách:** TV4 (Nguyễn Công Bảo Long · 2A202603297)
 - **Tệp luật:** `ket-qua/checks.py` (tổng **7 luật**: 3 luật starter + 4 luật mới, vượt yêu cầu ≥ 6 luật)
-- **Phạm vi đo hiện tại:**
-  - **Vòng 1:** Đủ **cả 4 phần việc `L1`–`L4`** (`8` snapshot: `r1_L1..L4_T.csv` và `r1_L1..L4_K1.csv` trên `ket-qua/schedule.csv`).
-  - **Vòng 2:** Hiện đo trên `L1` và `L4` (`4` snapshot: `r2_L1_T/K1`, `r2_L4_T/K1`); sẽ chạy lại đủ 4 phần việc ngay khi `L2` và `L3` hoàn tất Vòng 2.
+- **Phạm vi đo:** Đủ **cả 4 phần việc `L1`–`L4`** cho cả hai vòng (`8` snapshot Vòng 1 trên `ket-qua/schedule.csv` và `8` snapshot Vòng 2 trên `ket-qua/schedule_r2.csv`).
 
 ---
 
@@ -44,19 +42,23 @@
 | `E4` | 2 | 0 | 0 | `0 / 2 = 0,000` | `null` (`0 / 0`) | `0` cờ nên mẫu số precision = `0` (`null`); phân biệt `Truck`/`Car` van chở người cần ảnh camera. |
 | `E6` | 12 | 5 | 4 | `4 / 12 = 0,333` | `4 / 5 = 0,800` | **`R_GROUND_GHOST` đạt `2 / 2 = 1,000` (`100%`) precision** (bắt trúng `s04f59 5669` và `s05f24 5714` trên `L3`), `R_PTS` bắt trúng `2 / 3` (`s03f35 24088`, `s01f59 5610`). `8` ca bỏ sót là hộp ma trên vật cứng (tủ điện, bụi cây, dải phân cách) cần đối chiếu camera (`DX-02`). |
 
-### B. Vòng 2 (`ket-qua/script_eval_r2.json` · 4 snapshot: `r2_L1_T`, `r2_L1_K1`, `r2_L4_T`, `r2_L4_K1`)
+### B. Vòng 2 (`ket-qua/script_eval_r2.json` · Đủ cả 4 phần việc `L1`–`L4`, 8 snapshot)
 
 - **Tổng hợp:**
-  - Số dòng audit đối chiếu được: **`5`** (ngoài mẫu: `0`).
-  - Tổng cờ duy nhất: **`3`** · Số cờ khớp audit: **`2`**.
-  - **Recall tổng:** `2 / 5 = 0,400` (`40,0%` — tăng từ `33,3%` ở Vòng 1).
-  - **Precision tối thiểu:** `2 / 3 = 0,667` (`66,7%` — tăng mạnh từ `20,0%` ở Vòng 1).
+  - Số dòng audit đối chiếu được: **`19`** (ngoài mẫu: `0`).
+  - Tổng cờ duy nhất: **`5`** (giảm **`94,2%`** so với `86` cờ ở Vòng 1 nhờ `TV2`, `TV3`, `TV4` chạy cổng QC `checks.py` xử lý sạch cờ trước khi xuất `_T`).
+  - Số cờ khớp audit: **`2`**.
+  - **Recall tổng:** `2 / 19 = 0,105` (`10,5%` — vì `10/19` dòng audit Vòng 2 là `E8` thuộc tính `occluded` và `2/19` là `E6` vật cứng cần ảnh camera, nằm ngoài phạm vi kiểm hình học LiDAR; riêng trên mã `E2`, recall đạt **`2 / 2 = 100%`**).
+  - **Precision tối thiểu:** `2 / 5 = 0,400` (`40,0%` — tăng gần gấp đôi so với `22,1%` ở Vòng 1).
 
 | Mã lỗi | Audit | Cờ | Khớp | Recall | Precision tối thiểu | Giải thích |
 | :---: | ---: | ---: | ---: | ---: | ---: | --- |
-| `E2` | 2 | 3 | 2 | `2 / 2 = 1,000` | `2 / 3 = 0,667` | Nhờ siết `R_DAY` về `0,20 m` theo `DX-01`, script bắt trúng `2/2` ca `E2` ở Vòng 2 (`s02f33 p4` `+0,26 m` và `s02f25 p6` `+0,21 m`). |
-| `E7` | 1 | 0 | 0 | `0 / 1 = 0,000` | `null` (`0 / 0`) | Ca `s04f16 p1` lệch nhẹ hơn ngưỡng bảo thủ `0,95 m` của `R_CENTER_SHIFT` nên không gắn cờ (`0/0` → `null`). |
-| `E8` | 2 | 0 | 0 | `0 / 2 = 0,000` | `null` (`0 / 0`) | Lỗi thuộc tính `occluded` cần đối chiếu ảnh camera, nằm ngoài phạm vi kiểm hình học LiDAR (`0/0` → `null`). |
+| `E1` | 0 | 2 | 0 | `null` (`0 / 0`) | `0 / 2 = 0,000` | Không có lỗi `E1` ở Vòng 2 (`0/0` → `null`); `2` cờ `R_YAW_PCA` là cùng hộp `s01f46 #10949` (`L2`) bị che nửa dưới (đã xác minh camera là cờ nhầm ở `bf6ada3`). |
+| `E2` | 2 | 3 | 2 | `2 / 2 = 1,000` | `2 / 3 = 0,667` | Nhờ siết `R_DAY` về `0,20 m` theo `DX-01`, script bắt trúng **`2 / 2 (100%)`** lỗi `E2` còn sót ở Vòng 2 (`s02f33 p4` `+0,26 m` và `s02f25 p6` `+0,21 m` trên `L1`). |
+| `E3` | 4 | 0 | 0 | `0 / 4 = 0,000` | `null` (`0 / 0`) | `4` ca `Car` dài `3,45–3,57 m` (`L2`, `L3`) vẫn nằm trong dải nới `±15%` của `R_SIZE` (`l ≥ 3,23 m`), nên `0/0` → `null`. |
+| `E6` | 2 | 0 | 0 | `0 / 2 = 0,000` | `null` (`0 / 0`) | `2` hộp ma trên bụi cây/bãi xe đạp (`s01f59 #5622`, `#5631`) có nhiều điểm thân vật cứng nên cần kiểm camera (`DX-02`). |
+| `E7` | 1 | 0 | 0 | `0 / 1 = 0,000` | `null` (`0 / 0`) | Ca `s04f16 p1` lệch nhẹ hơn ngưỡng bảo thủ `0,95 m` của `R_CENTER_SHIFT` nên `0/0` → `null`. |
+| `E8` | 10 | 0 | 0 | `0 / 10 = 0,000` | `null` (`0 / 0`) | Lỗi thuộc tính `occluded` chiếm `52,6%` nhật ký Vòng 2, bắt buộc đối chiếu ảnh camera (`0/0` → `null`). |
 
 ---
 

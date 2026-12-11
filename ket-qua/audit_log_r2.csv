@@ -17,3 +17,4 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 2,L3,s01f59,5607,Car,TV3,TV1,2,E3,chinh,co,PL,[R-N01-05] Ca 3 chieu Car 3.56x1.60x1.38 m duoi chuan Bang 4.3 (3.80x1.70x1.40 m); noi ve 3.85x1.72x1.44 m va giu day -1.71 m,khong
 2,L3,s01f14,5574,Car,TV3,TV1,2,E3,chinh,co,PL,[R-N01-05] Kich thuoc Car 3.56x1.58x1.45 m duoi chuan Bang 4.3 (l>=3.80; w>=1.70); noi ve 3.85x1.72x1.45 m,khong
 2,L3,s05f11,5686,Car,TV3,TV1,2,E8,nhe,co,PL,[R-N01-01] Xe bi che khuat mot phan phia sau #5676 tren cam03 (dist=32.3 m; 44 diem) nhung occluded=0; bat occluded=1,khong
+2,L3,s05f11,5693,Car,TV3,TV4,3,E8,nhe,co,T,[R-N01-01] Xe Car tai dist=32.8 m bi che khuat chi con 26 diem LiDAR (occluded=0) lot qua K1; bat occluded=1,khong
