@@ -2,7 +2,9 @@
 
 - **Phụ trách:** TV4 (Nguyễn Công Bảo Long · 2A202603297)
 - **Tệp luật:** `ket-qua/checks.py` (tổng **7 luật**: 3 luật starter + 4 luật mới, vượt yêu cầu ≥ 6 luật)
-- **Phạm vi đo hiện tại:** `L1` và `L4` (`r1_L1_T`, `r1_L1_K1`, `r1_L4_T`, `r1_L4_K1` cho Vòng 1; `r2_L1_T`, `r2_L1_K1`, `r2_L4_T`, `r2_L4_K1` cho Vòng 2). Sẽ chạy lại trên đủ 4 phần việc `L1`–`L4` ngay khi `TV2` (`L2`) và `TV3` (`L3`) đồng bộ xong snapshot K1/K2.
+- **Phạm vi đo hiện tại:**
+  - **Vòng 1:** Đủ **cả 4 phần việc `L1`–`L4`** (`8` snapshot: `r1_L1..L4_T.csv` và `r1_L1..L4_K1.csv` trên `ket-qua/schedule.csv`).
+  - **Vòng 2:** Hiện đo trên `L1` và `L4` (`4` snapshot: `r2_L1_T/K1`, `r2_L4_T/K1`); sẽ chạy lại đủ 4 phần việc ngay khi `L2` và `L3` hoàn tất Vòng 2.
 
 ---
 
@@ -26,20 +28,21 @@
 
 ## 2. Kết quả đo bằng `scripts/script_eval.py` (kèm tử số & mẫu số)
 
-### A. Vòng 1 (`ket-qua/script_eval_r1.json` · 4 snapshot: `r1_L1_T`, `r1_L1_K1`, `r1_L4_T`, `r1_L4_K1`)
+### A. Vòng 1 (`ket-qua/script_eval_r1.json` · Đủ cả 4 phần việc `L1`–`L4`, 8 snapshot)
 
 - **Tổng hợp:**
-  - Số dòng audit đối chiếu được: **`12`** (ngoài mẫu: `1` dòng `E5` không có hộp tại `s02f33` của `L1`).
-  - Tổng cờ duy nhất: **`20`** · Số cờ khớp audit: **`4`**.
-  - **Recall tổng:** `4 / 12 = 0,333` (`33,3%`).
-  - **Precision tối thiểu:** `4 / 20 = 0,200` (`20,0%`).
+  - Số dòng audit đối chiếu được: **`26`** (ngoài mẫu: `1` dòng `E5` không có hộp tại `s02f33` của `L1`).
+  - Tổng cờ duy nhất: **`86`** · Số cờ khớp audit: **`16`**.
+  - **Recall tổng:** `16 / 26 = 0,615` (`61,5%`).
+  - **Precision tối thiểu:** `16 / 86 = 0,186` (`18,6%`).
 
 | Mã lỗi | Audit (`mẫu số recall`) | Cờ (`mẫu số precision`) | Khớp (`tử số`) | Recall | Precision tối thiểu | Giải thích |
 | :---: | ---: | ---: | ---: | ---: | ---: | --- |
-| `E1` | 2 | 0 | 0 | `0 / 2 = 0,000` | `null` (`0 / 0`) | `0` cờ nên mẫu số precision = `0` (`null`). 1 ca `s04f16 p15` là ngược đầu `180°` (PCA không phân biệt đầu/đuôi nếu không có camera), 1 ca `s02f33 p7` là `Cyclist` lệch `28°` (`< 35°`). |
-| `E2` | 2 | 17 | 2 | `2 / 2 = 1,000` | `2 / 17 = 0,118` | Bắt `100%` lỗi `E2` trong audit. `15` cờ còn lại là các hộp trên `L1` có độ hở `+0,21` đến `+0,29 m` (đạt v0 `≤ 0,30 m` nhưng vượt ngưỡng siết `≤ 0,20 m` của `DX-01` → đúng bằng chứng để duyệt `DX-01`!). |
-| `E3` | 5 | 1 | 1 | `1 / 5 = 0,200` | `1 / 1 = 1,000` | Bắt trúng `s02f51 p1` (`l = 3,15 m`). 4 ca bỏ sót (`l = 3,27–3,50 m` hoặc `w = 1,66–1,69 m`) vẫn nằm trong dải nới `±15%` của `R_SIZE` (`Car l ≥ 3,23 m`, `w ≥ 1,445 m`). |
-| `E6` | 3 | 2 | 1 | `1 / 3 = 0,333` | `1 / 2 = 0,500` | Bắt trúng `s03f35 24088` (`4` điểm `< 5`). 2 ca `L1` (`p9` tủ điện, `p15` bụi cây) có nhiều điểm thân vật thể cứng nên chỉ phân biệt được bằng camera (`DX-02`). |
+| `E1` | 2 | 2 | 0 | `0 / 2 = 0,000` | `0 / 2 = 0,000` | 1 ca `s04f16 p15` là ngược đầu `180°` (PCA không phân biệt đầu/đuôi nếu không có camera), 1 ca `s02f33 p7` là `Cyclist` lệch `28°` (`< 35°`). 2 cờ `R_YAW_PCA` trên `L2` (`s01f46 10949`) là cờ nhầm do cụm điểm chỉ thấy một phần thân xe. |
+| `E2` | 11 | 78 | 11 | `11 / 11 = 1,000` | `11 / 78 = 0,141` | Bắt **`100%`** lỗi `E2` trong audit toàn nhóm (`L1`–`L4`). `67` cờ còn lại chủ yếu là các hộp có độ hở `+0,21` đến `+0,29 m` (đạt v0 `≤ 0,30 m` nhưng vượt ngưỡng siết `≤ 0,20 m` của `DX-01` → bằng chứng thực tế để áp dụng `DX-01` ở Vòng 2). |
+| `E3` | 5 | 1 | 1 | `1 / 5 = 0,200` | `1 / 1 = 1,000` | Bắt trúng `s02f51 p1` (`l = 3,15 m`). 4 ca bỏ sót (`l = 3,27–3,50 m` hoặc `w = 1,66–1,69 m`) nằm trong dải nới `±15%` của `R_SIZE`. |
+| `E4` | 1 | 0 | 0 | `0 / 1 = 0,000` | `null` (`0 / 0`) | `0` cờ nên mẫu số precision = `0` (`null`); phân biệt `Truck`/`Car` van chở người cần ảnh camera (`s01f06 10999`). |
+| `E6` | 7 | 5 | 4 | `4 / 7 = 0,571` | `4 / 5 = 0,800` | **`R_GROUND_GHOST` đạt `2 / 2 = 1,000` (`100%`) precision** (bắt trúng `s04f59 5669` và `s05f24 5714` trên `L3`), `R_PTS` bắt trúng `2 / 3` (`s03f35 24088`, `s01f59 5610`). 3 ca bỏ sót là hộp ma trên vật cứng (tủ điện, bụi cây) cần đối chiếu camera (`DX-02`). |
 
 ### B. Vòng 2 (`ket-qua/script_eval_r2.json` · 4 snapshot: `r2_L1_T`, `r2_L1_K1`, `r2_L4_T`, `r2_L4_K1`)
 

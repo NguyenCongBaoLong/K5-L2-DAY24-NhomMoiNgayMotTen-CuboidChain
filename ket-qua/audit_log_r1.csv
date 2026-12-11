@@ -18,3 +18,11 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L2,s03f25,10988,Car,TV2,TV3,2,E6,chinh,co,PL,[R-N01-01] Hop ma tren bui cay dai phan cach (cam05; 26 diem; dist=26.3 m); da xoa
 1,L2,s03f25,10987,Car,TV2,TV3,2,E2,chinh,co,PL,[R-N01-04] Day hop chim duoi mat duong -0.44 m (dist=29.4 m; cam07 xe do sau dai co); nang z=1.05 m
 1,L2,s03f25,11007,Car,TV2,TV3,2,E2,chinh,co,T,[R-N01-04] Hop tac gia them bi chim -0.34 m (dist=27.8 m; cung kich thuoc/yaw voi 10987); nang z=1.04 m
+1,L2,s01f06,10929,Car,TV2,TV4,3,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.34 m (dist=25.4 m; 209 diem) lot qua K1; ha day cham ground_z
+1,L2,s01f46,11004,Cyclist,TV2,TV4,3,E2,chinh,co,T,[R-N01-04] Day hop cao hon mat duong +0.31 m (dist=15.8 m; 88 diem) lot qua K1; ha day cham ground_z
+1,L2,s02f17,10965,Car,TV2,TV4,3,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.35 m (dist=34.8 m; 92 diem) lot qua K1; ha day cham ground_z
+1,L3,s01f59,5602,Car,TV3,TV4,2,E2,chinh,co,PL,[R-N01-04] Day hop chim sau duoi mat duong -0.91 m (dist=26.0 m; 49 diem); nang day cham ground_z
+1,L3,s04f59,5670,Car,TV3,TV4,2,E2,chinh,co,PL,[R-N01-04] Day hop cao hon mat duong +0.31 m (dist=40.4 m; 82 diem); ha day cham ground_z
+1,L3,s01f59,5610,Car,TV3,TV4,2,E6,chinh,co,PL,[R-N01-02] Hop o dist=36.5 m chi co 3 diem LiDAR (<5 diem); da xoa hop ma
+1,L3,s04f59,5669,Car,TV3,TV4,2,E6,chinh,co,PL,[R-N01-01] Hop ma om mat dat tai dist=21.4 m (24 diem nhung >85% sat nen); da xoa
+1,L3,s05f24,5714,Car,TV3,TV4,2,E6,chinh,co,PL,[R-N01-01] Hop ma om mat dat tai dist=34.7 m (12 diem nhung >85% sat nen); da xoa
